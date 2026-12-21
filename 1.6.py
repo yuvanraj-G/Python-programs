@@ -1,4 +1,6 @@
-n=12345
+#product of variable n?
+
+n=7359
 total=1
 while n>0:
     digit=n%10
