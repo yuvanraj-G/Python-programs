@@ -1,5 +1,4 @@
 #product of variable n?
-
 n=7359
 total=1
 while n>0:
