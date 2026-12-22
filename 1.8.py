@@ -1,3 +1,5 @@
+#write python code for continuos three odd numbers: 
+
 n=[8,7,6,5,3,9,8,3,1]
 count=0
 for i in n:
