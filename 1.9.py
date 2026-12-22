@@ -1,6 +1,5 @@
 
 #reverse a vowels letter with sentence;
-
 n="programming"
 vowels="AEIOUaeiou"
 v=[]
