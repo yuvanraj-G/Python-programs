@@ -1,5 +1,4 @@
 #remove number in variable
-
 a = 4584924843414
 n = 4
 result = 0
